@@ -12,7 +12,7 @@
             --bg: #f8f6f1;
             --surface: #ffffff;
             --ink: #171717;
-            --muted: #4b4b4b;
+            --muted: #474747;
             --gold: #9e7830;
             --gold-bright: #c5a059;
             --border: #dfd6c3;
@@ -25,7 +25,7 @@
             margin: 0;
             background: var(--bg);
             color: var(--ink);
-            line-height: 1.8;
+            line-height: 1.85;
         }
 
         /* Capa / Splash */
@@ -36,7 +36,7 @@
             align-items: center;
             justify-content: center;
             text-align: center;
-            padding: 32px 20px;
+            padding: 36px 20px;
             background: radial-gradient(circle at top, #ffffff 0%, #efe9dc 100%);
             border-bottom: 4px solid var(--gold-bright);
         }
@@ -70,7 +70,7 @@
         }
 
         /* Estrutura de Conteúdo */
-        .content-wrapper { display: none; max-width: 920px; margin: auto; padding: 44px 20px 80px; }
+        .content-wrapper { display: none; max-width: 960px; margin: auto; padding: 36px 20px 84px; }
         .top-bar {
             display: flex;
             flex-wrap: wrap;
@@ -80,13 +80,33 @@
             background: var(--surface);
             border: 1px solid var(--border);
             padding: 14px 20px;
-            margin-bottom: 28px;
+            margin-bottom: 24px;
             border-left: 5px solid var(--gold);
         }
         .top-bar strong { color: var(--gold); letter-spacing: 1px; }
+        .nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 26px;
+        }
+        .nav-pills button {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--ink);
+            padding: 8px 14px;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.92rem;
+        }
+        .nav-pills button:hover {
+            border-color: var(--gold);
+            background: #f5efe2;
+        }
+
         .secao {
             background: var(--surface);
-            padding: 36px 32px;
+            padding: 38px 34px;
             margin-bottom: 34px;
             border: 1px solid var(--border);
             border-left: 5px solid var(--gold);
@@ -98,13 +118,13 @@
             letter-spacing: 1.5px;
             border-bottom: 2px solid var(--border);
             padding-bottom: 12px;
-            margin: 0 0 20px;
-            font-size: 1.25rem;
+            margin: 0 0 22px;
+            font-size: 1.28rem;
         }
-        h4 { color: var(--ink); margin: 22px 0 8px; font-size: 1.05rem; }
+        h4 { color: var(--ink); margin: 24px 0 10px; font-size: 1.08rem; }
         p { text-align: left; margin: 0 0 16px; font-size: 1.05rem; }
-        ul { margin: 8px 0 18px 22px; padding: 0; }
-        li { margin-bottom: 8px; }
+        ul, ol { margin: 8px 0 20px 24px; padding: 0; }
+        li { margin-bottom: 10px; }
 
         .scripture-box {
             background: #fcfaf5;
@@ -118,16 +138,84 @@
         .detalhe-tecnico {
             background: #faf8f3;
             border-left: 3px solid var(--gold-bright);
-            padding: 18px 20px;
+            padding: 20px 22px;
+            margin: 20px 0;
+        }
+        .quadro-treino {
+            background: #f5f1e8;
+            border: 1px solid var(--border);
+            padding: 18px 22px;
             margin: 18px 0;
         }
         .alerta-saude {
             background: #fff9ec;
             border: 1px solid #e0be78;
-            padding: 14px 18px;
-            margin: 16px 0;
-            font-size: 0.96rem;
+            padding: 16px 20px;
+            margin: 20px 0;
+            font-size: 0.97rem;
             color: var(--muted);
+        }
+
+        /* Ferramentas Interativas */
+        .lab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 18px;
+            margin-top: 16px;
+        }
+        .lab-card {
+            background: #fcfaf5;
+            border: 1px solid var(--border);
+            padding: 20px;
+        }
+        .timer-display {
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: var(--gold);
+            text-align: center;
+            margin: 10px 0;
+        }
+        .btn-mini {
+            background: var(--surface);
+            border: 1px solid var(--gold);
+            color: var(--ink);
+            padding: 9px 12px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 4px 2px;
+        }
+        .btn-mini.active, .btn-mini:hover {
+            background: var(--gold-bright);
+            color: #111;
+        }
+        .trava-box {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            padding: 14px;
+            margin-top: 10px;
+            font-size: 1.05rem;
+        }
+        .trava-box.bic-mode {
+            border-color: var(--gold);
+            background: #fffdf7;
+            letter-spacing: 0.04em;
+        }
+        .checklist-item {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            font-size: 0.98rem;
+        }
+        textarea {
+            width: 100%;
+            min-height: 95px;
+            padding: 12px;
+            border: 1px solid #b8ab92;
+            font-family: inherit;
+            font-size: 1rem;
+            background: var(--surface);
+            color: var(--ink);
         }
 
         /* Prova */
@@ -177,7 +265,7 @@
             font-size: 1rem;
         }
         @media (max-width: 600px) {
-            .secao { padding: 24px 18px; }
+            .secao { padding: 26px 18px; }
         }
     </style>
 </head>
@@ -195,78 +283,202 @@
 <div id="app" class="content-wrapper">
     <div class="top-bar">
         <strong>AVANCE FTA — FORMAÇÃO EM ORATÓRIA</strong>
+        <span>Fundo Claro • Laboratório Vocal • Certificado PDF</span>
+    </div>
 
     <div id="intro-seca" class="secao">
         <h3>A Arte da Oratória e a Engenharia da Comunicação</h3>
-        <p>Você não pode simplesmente falar. Você precisa envolver o seu auditório. Antes de convencer o outro, é indispensável desenvolver os mecanismos internos e externos da sua fala.</p>
-        <p>Este curso vai além de truques superficiais: ele trata a fala como <strong>Engenharia da Comunicação</strong> — unindo fisiologia vocal, dicção, presença corporal, ética retórica e arquitetura de argumento.</p>
+        <p>Você não pode simplesmente falar. Você precisa envolver, orientar e transformar o seu auditório. Antes de convencer o outro, é indispensável desenvolver os mecanismos internos e externos da sua fala: respiração, articulação, ressonância, postura, ética e arquitetura argumentativa.</p>
+        <p>Este curso trata a fala como <strong>Engenharia da Comunicação</strong> — não um catálogo de frases prontas nem um apanhado de truques superficiais, mas um sistema disciplinado que une fisiologia vocal, precisão linguística, presença cênica e responsabilidade moral.</p>
 
         <div class="scripture-box">
             "O Senhor DEUS me deu uma língua erudita, para que eu saiba dizer boa palavra ao cansado. Ele me desperta todas as manhãs; desperta o meu ouvido para que eu ouça como aqueles que aprendem."<br>
             <small>— Isaías 50:4</small>
         </div>
 
-        <p>No pedestal, na tribuna, na sala de aula ou no púlpito, você atua como comunicador e formador de consciência. A clareza da sua voz deve servir à verdade da sua mensagem.</p>
+        <p>No pedestal, na tribuna, na sala de aula ou no púlpito, você não atua apenas como transmissor de dados: você é formador de consciência. Quanto maior a clareza da sua voz e a solidez do seu raciocínio, menor a necessidade de gritar ou competir por atenção.</p>
         <button class="btn-action" onclick="liberarCurso()">ACESSAR CONTEÚDO COMPLETO</button>
     </div>
 
     <div id="curso-completo" style="display:none;">
-        <div class="secao">
-            <h3>Desenvolvimento da Postura e Presença Cênica</h3>
-            <p>A postura é a primeira mensagem entregue ao auditório. Antes da primeira sílaba, o público já avaliou estabilidade, abertura e coerência.</p>
-            <div class="detalhe-tecnico">
-                <p><b>Como se vestir:</b> O traje comunica contexto e respeito ao público. Regra de ouro: a roupa valida a autoridade da fala e nunca compete com a mensagem.</p>
-                <p><b>Base corporal:</b> Pernas abertas em excesso passam arrogância ou desleixo; pernas fechadas demais sugerem insegurança. Distribua o peso de forma equilibrada sobre os dois pés.</p>
-                <p><b>Gestos e vícios:</b> Evite mexer no cabelo, ajustar óculos repetidamente ou esconder as mãos nos bolsos. Mãos visíveis e contidas reforçam transparência e foco.</p>
-            </div>
+        <nav class="nav-pills" aria-label="Navegação do curso">
+            <button type="button" onclick="irPara('sec-postura')">Postura</button>
+            <button type="button" onclick="irPara('sec-voz')">Voz &amp; Pregas Vocais</button>
+            <button type="button" onclick="irPara('sec-diccao')">Dicção</button>
+            <button type="button" onclick="irPara('sec-retorica')">Retórica</button>
+            <button type="button" onclick="irPara('sec-engenharia')">Engenharia</button>
+            <button type="button" onclick="irPara('sec-lab')">Laboratório</button>
+            <button type="button" onclick="irPara('sec-prova')">Prova &amp; Certificado</button>
+        </nav>
+
+        <div id="sec-postura" class="secao">
+            <h3>Postura, Presença Cênica e Indumentária</h3>
+            <p>A postura é a primeira comunicação entregue ao auditório. Antes da primeira sílaba, o público já avaliou estabilidade, abertura, tensão residual e coerência entre o papel assumido e o espaço ocupado.</p>
+
+            <h4>Indumentária como Código de Contexto</h4>
+            <p>O traje comunica respeito, função e leitura de ambiente. Em cerimônias, tribunais, aulas ou cultos, a roupa deve validar a autoridade da fala sem roubar o foco da mensagem. Excessos visuais, estampas agressivas ou peças mal ajustadas criam ruído antes mesmo do início do discurso.</p>
+
+            <h4>Base Corporal, Eixos e Deslocamento</h4>
+            <ul>
+                <li><b>Base equilibrada:</b> Mantenha os pés alinhados aproximadamente à largura dos quadris, com joelhos destravados (nunca hiperestendidos, para não bloquear o retorno venoso e a respiração).</li>
+                <li><b>Evite extremos:</b> Pernas excessivamente abertas transmitem arrogância ou postura defensiva; pernas cruzadas ou coladas em excesso sugerem fragilidade ou retraimento.</li>
+                <li><b>Deslocamento intencional:</b> Caminhe apenas para marcar transição de ideia, abrir um ponto novo ou acolher um setor do auditório — nunca por ansiedade.</li>
+            </ul>
+
+            <h4>Gestos, Mãos Visíveis e Olhar</h4>
+            <ul>
+                <li><b>Mãos visíveis e na zona de alcance:</b> Mantenha as mãos entre a linha da cintura e a do peito, com gestos amplos o bastante para o tamanho da sala e coerentes com o tamanho da ideia.</li>
+                <li><b>Eliminação de vícios:</b> Mexer no cabelo, ajustar óculos repetidamente, estalar dedos ou esconder as mãos nos bolsos drena energia do argumento e quebra o contato visual.</li>
+                <li><b>Varredura do olhar:</b> Sustente o olhar em pessoas reais por 2 a 4 segundos antes de passar ao próximo grupo, em vez de varrer o teto ou ler o chão.</li>
+            </ul>
         </div>
 
-        <div class="secao">
-            <h3>Fisiologia da Voz, Pregas Vocais e Treinamento Prático</h3>
-            <p>Sem controle respiratório não há sustentação; sem técnica vocal não há longevidade. A voz profissional exige preparo muscular, economia de ar e ajuste de ressonância.</p>
+        <div id="sec-voz" class="secao">
+            <h3>Fisiologia da Voz, Pregas Vocais e Treinamento Avançado</h3>
+            <p>Sem controle de ar não há sustentação; sem preparo das pregas vocais e do trato vocal não há resistência ao longo de palestras, aulas ou pregações. O orador profissional trata o aparelho fonador como instrumento de alta precisão.</p>
 
-            <h4>1. Caneta BIC na Horizontal entre os Dentes (Articulação)</h4>
-            <p>Posicione o corpo de uma caneta BIC na horizontal, apoiado suavemente entre os caninos/pré-molares (sem morder com força máxima), e leia um parágrafo em voz alta articulando cada consoante. Ao retirar a caneta, releia o mesmo texto percebendo maior amplitude labial e clareza.</p>
+            <h4>1. Caneta BIC na Horizontal entre os Dentes (Articulação e Amplitude)</h4>
+            <p>Posicione o corpo de uma caneta BIC na horizontal, apoiado de forma firme e segura entre os dentes pré-molares/caninos (sem morder com força máxima para não lesionar o esmalte nem travar a ATM). Leia um texto de 150 a 250 palavras em voz alta, exagerando o movimento de lábios e língua para vencer a barreira.</p>
+            <div class="quadro-treino">
+                <b>Rotina sugerida (3 a 5 minutos):</b>
+                <ol>
+                    <li>60s de leitura com a caneta em ritmo moderado.</li>
+                    <li>30s de pausa e soltura da mandíbula.</li>
+                    <li>60s de releitura <em>sem</em> a caneta, comparando nitidez, projeção e economia de esforço.</li>
+                </ol>
+            </div>
 
-            <h4>2. Canudo da Caneta (SOVTE — Aspiração, Fluxo e Pregas Vocais)</h4>
-            <p>Utilize o tubo oco de uma caneta (sem carga) como exercício de trato vocal semiocluído: faça inspirações calmas e controladas pelo canudo para perceber o fluxo aéreo e, em seguida, emita sopros/sons suaves e contínuos (<em>u</em> ou <em>v</em>) sem empurrar o ar. Isso equilibra a pressão subglótica e favorece a coaptação eficiente das pregas vocais.</p>
+            <h4>2. Canudo da Caneta (SOVTE — Fluxo Aéreo, Pressão e Pregas Vocais)</h4>
+            <p>Utilize o tubo oco de uma caneta (sem carga interna e higienizado) como exercício de <strong>trato vocal semiocluído (SOVTE)</strong>. Primeiro, faça inspirações calmas e controladas pelo canudo para perceber a resistência do fluxo de ar. Em seguida, emita sopros suaves e contínuos e, depois, fonação leve (vogal <em>u</em> ou <em>v</em> sustentada) sem empurrar o ar com o pescoço.</p>
+            <p>Esse estreitamento controlado ajuda a equilibrar a pressão subglótica com a resistência supraglótica, reduzindo o impacto brusco entre as pregas vocais e favorecendo uma emissão mais limpa.</p>
 
             <h4>3. Protocolo Completo de Cantores e Comunicadores</h4>
             <ul>
-                <li><b>Respiração diafragmática (apoio):</b> Inspire expandindo costelas inferiores e abdômen; expire em contagem estável (6, 8 e 10 segundos) sem levantar os ombros.</li>
-                <li><b>Humming (ressonância anterior):</b> Emita um <em>m</em> suave sentindo vibração leve nos lábios e na face, sem apertar a garganta.</li>
-                <li><b>Vibração de lábios e língua (<em>lip/tongue trills</em>):</b> Faça <em>brrr</em> ou <em>trrr</em> em trajetos curtos para soltar tensões das pregas vocais.</li>
-                <li><b>Sirenes suaves e glissandos:</b> Deslize do grave confortável ao médio-agudo e volte, sem forçar volume, ampliando flexibilidade.</li>
-                <li><b>Staccato diafragmático:</b> Emita pulsos curtos (<em>ha-ha-ha</em> ou <em>pá-té-ki-tó-gú</em>) para treinar precisão articulatória e coordenação respiratória.</li>
-                <li><b>Projeção e microfone:</b> Projete a partir do apoio e da ressonância; mantenha distância estratégica do microfone para evitar estouros nas plosivas (<em>p, b, t, d</em>) e nunca cubra o rosto.</li>
-                <li><b>Desaquecimento vocal:</b> Ao encerrar falas longas, faça 2 minutos de <em>humming</em> descendente e hidratação com água em temperatura ambiente.</li>
+                <li><b>Respiração diafragmática (apoio):</b> Inspire pelo nariz expandindo costelas inferiores, flancos e abdômen; expire em contagem estável (6s, 8s, 10s, 12s) sem elevar os ombros.</li>
+                <li><b>Humming (ressonância anterior):</b> Emita um <em>m</em> suave e contínuo buscando vibração leve nos lábios, nariz e maçãs do rosto, mantendo a faringe aberta.</li>
+                <li><b>Lip e tongue trills (vibração de lábios e língua):</b> Execute <em>brrr</em> ou <em>trrr</em> em grupos curtos para liberar tensão glótica e aquecer a transição de registros.</li>
+                <li><b>Sirenes suaves e glissandos:</b> Deslize do grave confortável ao médio-agudo e retorne com volume moderado, trabalhando elasticidade sem forçar bordas.</li>
+                <li><b>Staccato diafragmático:</b> Pratique impulsos curtos e limpos (<em>ha-ha-ha</em> ou sequências silábicas como <em>pá-té-ki-tó-gú</em>) para coordenar diafragma e ataque vocálico.</li>
+                <li><b>Projeção e microfone:</b> Projete a partir do apoio e da ressonância, não da constrição laríngea. Mantenha distância estratégica do microfone para evitar estouros nas plosivas (<em>p, b, t, d</em>) e nunca cubra o rosto.</li>
+                <li><b>Desaquecimento vocal:</b> Após longas falas, faça 2 a 3 minutos de <em>humming</em> descendente e hidratação com água em temperatura ambiente.</li>
             </ul>
 
             <div class="alerta-saude">
-                <b>Cuidado clínico:</b> Hidrate-se ao longo do dia, evite pigarrear com força e interrompa qualquer exercício se sentir dor, ardor ou aperto na mandíbula (ATM). Rouquidão persistente por mais de duas semanas exige avaliação médica/fonoaudiológica.
+                <b>Cuidado clínico e higiene vocal:</b> Mantenha hidratação sistêmica ao longo do dia, evite pigarrear com força (prefira gole d'água ou deglutição suave) e interrompa qualquer exercício diante de dor, ardor, queimação ou estalos dolorosos na ATM. Rouquidão persistente por mais de 14 dias exige avaliação médica (otorrinolaringologia) e fonoaudiológica.
             </div>
         </div>
 
-        <div class="secao">
-            <h3>Dicção, Retórica e Conteúdo Persuasivo</h3>
-            <p>Técnica sem verdade vira manipulação. A precisão vocabular deve servir à clareza, à ética e ao impacto real sobre quem escuta.</p>
+        <div id="sec-diccao" class="secao">
+            <h3>Dicção, Articulação, Prosódia e Ritmo</h3>
+            <p><strong>Dicção</strong> é a clareza com que cada fonema e sílaba chega ao ouvido do ouvinte; <strong>articulação</strong> é o trabalho mecânico de lábios, língua, véu palatino e mandíbula; <strong>prosódia</strong> é a música da frase (acento, melodia, pausa e velocidade).</p>
+
+            <h4>Mapa Prático de Consoantes e Pontos de Articulação</h4>
+            <ul>
+                <li><b>Bilabiais (<em>p, b, m</em>):</b> Exigem fechamento preciso dos lábios; em discursos longos, a preguiça labial transforma <em>b</em> e <em>p</em> em sons abafados.</li>
+                <li><b>Labiodentais (<em>f, v</em>):</b> Apoio leve do lábio inferior nos incisivos superiores, mantendo o sopro contínuo sem assobio excessivo.</li>
+                <li><b>Dentais e alveolares (<em>t, d, n, l, r, s, z</em>):</b> Ponta da língua ativa na crista alveolar; evita o "engolimento" de finais de palavra (como <em>-ão</em>, <em>-s</em> e <em>-r</em>).</li>
+                <li><b>Palatais e velares (<em>nh, lh, ch/x, k, g</em>):</b> Dorso da língua bem posicionado para impedir que palavras longas emboladas percam inteligibilidade.</li>
+            </ul>
+
+            <h4>Cadência, Pausas e Combate ao "Falar Correndo"</h4>
+            <p>O público precisa de <strong>pausas silenciosas</strong> para processar conceitos densos. Troque o "é... né... tá..." por silêncio intencional de 1 a 2 segundos antes da palavra-chave. Varie o andamento: acelere levemente em relatos narrativos secundários e desacelere em teses, definições e conclusões.</p>
+
             <div class="detalhe-tecnico">
-                <p><b>Rui Barbosa:</b> Vocabulário exato e estrutura lógica para construir argumentos sólidos sem afetação gratuita.</p>
-                <p><b>Paulo diante de Agripa (Atos 26):</b> Demonstra o valor do exórdio respeitoso, da escuta estratégica e da argumentação coerente.</p>
-                <p><b>O Mensageiro de Davi (2 Samuel 1):</b> Mostra o custo da mentira oportunista na comunicação pública. O orador deve ser fiel aos fatos.</p>
+                <p><b>Exercício diário de dicção (5 min):</b> Leia um texto técnico marcando com barra (/) as pausas de ideia, sublinhando a palavra nuclear de cada frase e pronunciando as sílabas finais sem derrubar o volume.</p>
             </div>
         </div>
 
-        <div class="secao">
-            <h3>Engenharia da Comunicação e Rédeas do Discurso</h3>
-            <p>A <strong>Oratória Persuasiva</strong> constrói pontes e transforma; a <strong>Oratória Vexatória</strong> expõe ao ridículo com gírias, apelidos e diminutivos que corroem a <em>gravitas</em>.</p>
-            <p>De <strong>Sócrates</strong> (maiêutica) a <strong>Martin Luther King Jr.</strong> (cadência e ritmo), passando pelos <strong>Tribunos de Roma</strong>, a liderança verbal exige domínio emocional, preparo e responsabilidade.</p>
+        <div id="sec-retorica" class="secao">
+            <h3>Retórica, Argumentação e Conteúdo Persuasivo</h3>
+            <p>Dicção impecável sem conteúdo consistente apenas embeleza o vazio. A persuasão duradoura combina estrutura lógica, repertório histórico/bíblico e integridade documental.</p>
+
+            <h4>Arquitetura Clássica do Discurso</h4>
+            <ol>
+                <li><b>Exórdio:</b> Abertura que conquista atenção e benevolência sem bajulação servil nem agressividade gratuita.</li>
+                <li><b>Narração e partição:</b> Contextualização objetiva do problema e apresentação clara dos eixos que serão tratados.</li>
+                <li><b>Argumentação e provas:</b> Encadeamento de fatos, analogias, dados e exemplos que sustentam a tese.</li>
+                <li><b>Refutação:</b> Antecipação leal das objeções mais fortes do auditório, respondendo ao argumento — não caricaturando a pessoa.</li>
+                <li><b>Peroração:</b> Síntese memorável, chamada à ação e encerramento com peso moral.</li>
+            </ol>
+
+            <h4>Casos de Estudo no Curso</h4>
+            <div class="detalhe-tecnico">
+                <p><b>Rui Barbosa:</b> Precisão vocabular a serviço da estratégia jurídica e política — cercar o adversário com clareza, lógica e rigor, nunca usando erudição como cortina de fumaça.</p>
+                <p><b>Paulo diante de Agripa (Atos 26):</b> Domínio de registro, cortesia institucional, narrativa biográfica coerente e transição firme para o apelo central.</p>
+                <p><b>O Mensageiro de Davi (2 Samuel 1):</b> Lição severa sobre governança da informação: mentir para agradar quem detém o poder destrói a credibilidade e pode custar caro. O orador deve ser servo da verdade.</p>
+            </div>
+        </div>
+
+        <div id="sec-engenharia" class="secao">
+            <h3>Engenharia da Comunicação, Liderança e Rédeas do Discurso</h3>
+            <p>A <strong>Oratória Persuasiva</strong> constrói pontes e promove transformação real; a <strong>Oratória Vexatória</strong> expõe ao ridículo por meio de deboche, apelidos, gírias deslocadas e diminutivos que corroem a <em>gravitas</em> (peso moral e institucional).</p>
+
+            <h4>Modelos Históricos de Condução</h4>
+            <ul>
+                <li><b>Sócrates:</b> A maiêutica como ferramenta de descoberta — perguntas bem formuladas obrigam o interlocutor a examinar suas próprias premissas.</li>
+                <li><b>Martin Luther King Jr.:</b> Cadência, anáfora, ritmo crescente e ancoragem ética capazes de mobilizar consciência coletiva.</li>
+                <li><b>Tribunos de Roma e governantes da Antiguidade:</b> Compreensão de que dominar a palavra é disputar o enquadramento político e emocional da praça pública.</li>
+            </ul>
+
+            <h4>Domínio Emocional e Improviso Estruturado</h4>
+            <p>Quando surgir pergunta hostil, falha técnica ou mudança de roteiro, não improvise no vazio: use um esquema de 3 tempos (<b>Validar/Enquadrar → Responder com 1 eixo → Retomar o foco</b>). A calma do comunicador regula o sistema nervoso da sala.</p>
+
             <div class="detalhe-tecnico">
                 <p><b>Gilberto Moreira:</b> Escritor, Missionário e Educador. Desenvolveu a Engenharia da Comunicação e ferramentas de coerência (Calculadora MC e SC). Professor de Hebraico e Teologia. Desenvolvedor dos ecossistemas digitais AVANCE - FTA.</p>
             </div>
         </div>
 
-        <div class="secao">
+        <div id="sec-lab" class="secao">
+            <h3>Laboratório Prático do Orador</h3>
+            <p>Ferramentas para treinar no dia a dia antes de subir ao pedestal, à tribuna ou ao púlpito.</p>
+
+            <div class="lab-grid">
+                <div class="lab-card">
+                    <h4>Cronômetro Vocal</h4>
+                    <div>
+                        <button type="button" class="btn-mini active" onclick="setTimerPreset(60, this)">60s BIC</button>
+                        <button type="button" class="btn-mini" onclick="setTimerPreset(45, this)">45s Canudo</button>
+                        <button type="button" class="btn-mini" onclick="setTimerPreset(120, this)">2m Humming</button>
+                    </div>
+                    <div id="timerDisplay" class="timer-display">01:00</div>
+                    <button type="button" class="btn-mini" onclick="startTimer()">Iniciar</button>
+                    <button type="button" class="btn-mini" onclick="pauseTimer()">Pausar</button>
+                    <button type="button" class="btn-mini" onclick="resetTimer()">Zerar</button>
+                </div>
+
+                <div class="lab-card">
+                    <h4>Calculadora de Ritmo (PPM)</h4>
+                    <textarea id="textoRitmo" placeholder="Cole ou digite um trecho do seu discurso para medir o ritmo em palavras por minuto..."></textarea>
+                    <div style="margin-top:8px;">
+                        <button type="button" class="btn-mini" onclick="toggleRitmo()">Iniciar / Parar Leitura</button>
+                        <button type="button" class="btn-mini" onclick="resetRitmo()">Limpar</button>
+                    </div>
+                    <p id="resultadoRitmo" style="margin-top:10px; font-weight:bold; color:var(--gold);">Meta ideal: 120 a 155 palavras/min.</p>
+                </div>
+            </div>
+
+            <div class="lab-card" style="margin-top:18px;">
+                <h4>Trava-Línguas Graduados (Caneta BIC / Sem Caneta)</h4>
+                <div>
+                    <button type="button" class="btn-mini active" onclick="setTrava(0, this)">Nível 1</button>
+                    <button type="button" class="btn-mini" onclick="setTrava(1, this)">Nível 2</button>
+                    <button type="button" class="btn-mini" onclick="setTrava(2, this)">Nível 3</button>
+                    <button type="button" class="btn-mini" id="btnBicMode" onclick="toggleBicMode()">Modo Caneta BIC: OFF</button>
+                    <button type="button" class="btn-mini" onclick="contarRepeticao()">+1 Repetição (<span id="repCount">0</span>)</button>
+                </div>
+                <div id="travaTexto" class="trava-box">O rato roeu a roupa do rei de Roma, e a rainha de raiva roeu o resto.</div>
+            </div>
+
+            <div class="lab-card" style="margin-top:18px;">
+                <h4>Checklist Pré-Fala</h4>
+                <label class="checklist-item"><input type="checkbox"> Garrafa de água em temperatura ambiente por perto.</label>
+                <label class="checklist-item"><input type="checkbox"> Aquecimento concluído (caneta BIC, canudo/SOVTE, humming e sirenes).</label>
+                <label class="checklist-item"><input type="checkbox"> Microfone testado com distância segura e sem esconder o rosto.</label>
+                <label class="checklist-item"><input type="checkbox"> Base corporal firme, mãos visíveis e roteiro com pausas marcadas.</label>
+            </div>
+        </div>
+
+        <div id="sec-prova" class="secao">
             <h3>Avaliação de Proficiência (20 Questões)</h3>
             <form id="provaForm">
                 <input type="text" id="nome" placeholder="Nome Completo" required>
@@ -304,6 +516,16 @@
         { q: "O exórdio em uma fala (como a de Paulo em Atos 26) serve para:", opts: ["Finalizar o discurso de forma abrupta", "Ganhar a atenção e a benevolência do ouvido", "Ofender a inteligência do oponente"], a: 1 }
     ];
 
+    const travas = [
+        "O rato roeu a roupa do rei de Roma, e a rainha de raiva roeu o resto.",
+        "Três pratos de trigo para três tigres tristes, triturados na trilha tranquila.",
+        "Pedro pregou pregos pretos em portas prateadas, provando precisão pronunciada."
+    ];
+
+    let timerSec = 60, timerPreset = 60, timerInterval = null;
+    let ritmoStart = null, ritmoRunning = false;
+    let repCount = 0, bicMode = false;
+
     function exibirIntro() {
         document.getElementById('capa').style.display = 'none';
         document.getElementById('app').style.display = 'block';
@@ -314,6 +536,98 @@
         window.scrollTo(0, 0);
         renderQuestoes();
     }
+    function irPara(id) {
+        const el = document.getElementById(id);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function beep() {
+        try {
+            const ctx = new (window.AudioContext || window.webkitAudioContext)();
+            const osc = ctx.createOscillator();
+            osc.type = 'sine';
+            osc.frequency.value = 880;
+            osc.connect(ctx.destination);
+            osc.start();
+            setTimeout(() => { osc.stop(); ctx.close(); }, 250);
+        } catch (e) {}
+    }
+    function renderTimer() {
+        const m = String(Math.floor(timerSec / 60)).padStart(2, '0');
+        const s = String(timerSec % 60).padStart(2, '0');
+        document.getElementById('timerDisplay').textContent = `${m}:${s}`;
+    }
+    function setTimerPreset(sec, btn) {
+        pauseTimer();
+        timerPreset = sec;
+        timerSec = sec;
+        renderTimer();
+        document.querySelectorAll('#sec-lab .lab-card:first-child .btn-mini').forEach(b => b.classList.remove('active'));
+        if (btn) btn.classList.add('active');
+    }
+    function startTimer() {
+        if (timerInterval) return;
+        timerInterval = setInterval(() => {
+            if (timerSec > 0) {
+                timerSec--;
+                renderTimer();
+            } else {
+                pauseTimer();
+                beep();
+            }
+        }, 1000);
+    }
+    function pauseTimer() {
+        clearInterval(timerInterval);
+        timerInterval = null;
+    }
+    function resetTimer() {
+        pauseTimer();
+        timerSec = timerPreset;
+        renderTimer();
+    }
+
+    function toggleRitmo() {
+        const out = document.getElementById('resultadoRitmo');
+        if (!ritmoRunning) {
+            ritmoStart = Date.now();
+            ritmoRunning = true;
+            out.textContent = "Lendo... clique novamente ao terminar.";
+        } else {
+            ritmoRunning = false;
+            const mins = Math.max((Date.now() - ritmoStart) / 60000, 0.05);
+            const txt = document.getElementById('textoRitmo').value.trim();
+            const words = txt ? txt.split(/\s+/).length : 0;
+            const ppm = Math.round(words / mins);
+            out.textContent = `${words} palavras em ${mins.toFixed(2)} min = ${ppm} PPM (ideal: 120–155).`;
+        }
+    }
+    function resetRitmo() {
+        ritmoRunning = false;
+        document.getElementById('textoRitmo').value = '';
+        document.getElementById('resultadoRitmo').textContent = 'Meta ideal: 120 a 155 palavras/min.';
+    }
+
+    function setTrava(idx, btn) {
+        document.getElementById('travaTexto').textContent = travas[idx];
+        document.querySelectorAll('#sec-lab .lab-card:nth-of-type(2) .btn-mini').forEach(b => {
+            if (b.textContent.startsWith('Nível')) b.classList.remove('active');
+        });
+        if (btn) btn.classList.add('active');
+    }
+    function toggleBicMode() {
+        bicMode = !bicMode;
+        const box = document.getElementById('travaTexto');
+        const btn = document.getElementById('btnBicMode');
+        box.classList.toggle('bic-mode', bicMode);
+        btn.classList.toggle('active', bicMode);
+        btn.textContent = `Modo Caneta BIC: ${bicMode ? 'ON' : 'OFF'}`;
+    }
+    function contarRepeticao() {
+        repCount++;
+        document.getElementById('repCount').textContent = repCount;
+    }
+
     function renderQuestoes() {
         const area = document.getElementById('questoesArea');
         area.innerHTML = '';
